@@ -1,0 +1,1 @@
+SignalActor model for pre-allocated vars and commands for modifying state (and triggering recompute of cached intermediate vars). Mutable object sample-wise processing.
