@@ -1,0 +1,1 @@
+This is to provide an endpoint for RPC (Thrift binary or JSON protocols) so that a front-end app can send data into a running instance of the Scalaudio engine.
